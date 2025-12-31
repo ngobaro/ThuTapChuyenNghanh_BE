@@ -1,0 +1,21 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /music
+
+spring:
+  datasource:
+    url: "jdbc:mysql://localhost:3306/music_db"
+    username: root
+    password: ngobao0602
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  jwt:
+    signerKey: "4f884fa882b67ebc440665bed54fa5e8eebe1f7964f54e63b7607eeb54b0d46a"
+
+logging:
+  level:
+    org.springframework.web: DEBUG
+    org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping: TRACE

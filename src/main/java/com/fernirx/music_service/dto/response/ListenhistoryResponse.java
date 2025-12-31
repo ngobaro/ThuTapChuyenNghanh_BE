@@ -1,0 +1,18 @@
+package com.fernirx.music_service.dto.response;
+
+import lombok.*;
+import lombok.experimental.FieldDefaults;
+
+import java.time.LocalDateTime;
+
+@Data
+@Builder
+@NoArgsConstructor
+@AllArgsConstructor
+@FieldDefaults(level = AccessLevel.PRIVATE)
+public class ListenhistoryResponse {
+    Integer id;
+    Integer iduser;
+    Integer idsong;
+    LocalDateTime listenDate;
+}
